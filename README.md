@@ -2,7 +2,8 @@
 
 - **Part 1 (Node internals):** answers are in [part1-answers.md](part1-answers.md).
 - **Part 2 (Express CRUD):** the API is in [index.js](index.js). Every route reads and writes [users.json](users.json) with the `fs` module; no data is kept in memory.
-- **Postman collection:** [Assignment3.postman_collection.json](Assignment3.postman_collection.json)
+- **Postman collection (link):** https://www.postman.com/altimetry-observer-78848730-s-team/route-assignments/collection/maurm9b/assignment-3-users-crud
+- **Postman collection (exported file):** [Assignment3.postman_collection.json](Assignment3.postman_collection.json)
 
 ## Run
 
